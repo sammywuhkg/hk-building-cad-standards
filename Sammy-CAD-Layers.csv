@@ -1,0 +1,255 @@
+﻿layer,state,plot,color_aci,color_name,linetype,lineweight_mm
+000 Xsite,on,True,8,,Continuous,0.09
+0,on,True,7,white,Continuous,
+001 Xgrid,on,True,9,,Continuous,0.09
+002 Xcolumn,on,True,4,cyan,Continuous,0.4
+003 Xplan-lower,on,True,7,white,Continuous,0.15
+004 Xplan-upper,on,True,7,white,Continuous,0.15
+005 Xplan-typ,on,True,7,white,Continuous,0.15
+006 Xelev_sec,on,True,6,magenta,Continuous,0.09
+007 Xframing,on,True,9,,Continuous,0.15
+008 Xservice,on,True,9,,Continuous,0.15
+009 Xother,on,True,8,,Continuous,0.15
+010 Title Block,on,True,7,white,Continuous,0.2
+011 Table,on,True,7,white,Continuous,0.09
+025-Grid-H,on,True,8,,CENTER,0.09
+025-Grid-V,on,True,8,,CENTER,0.09
+026-GT-H000,on,True,2,yellow,Continuous,0.2
+026-GT-H090,on,True,2,yellow,Continuous,0.2
+026-GT-H180,on,True,2,yellow,Continuous,0.2
+026-GT-H270,on,True,2,yellow,Continuous,0.2
+026-GT-V000,on,True,2,yellow,Continuous,0.2
+026-GT-V090,on,True,2,yellow,Continuous,0.2
+026-GT-V180,on,True,2,yellow,Continuous,0.2
+026-GT-V270,on,True,2,yellow,Continuous,0.2
+027-Grid Mark,on,True,8,,Continuous,0.09
+030 Grid Dim,on,True,8,,Continuous,0.13
+031 Dimension,on,True,8,,Continuous,0.13
+032 Level,on,True,1,red,Continuous,0.13
+035 Coordinate,on,True,7,white,Continuous,0.2
+036 Centre Line,on,True,8,,Continuous,
+040 Ctext,on,True,2,yellow,Continuous,0.2
+040 Text,on,True,2,yellow,Continuous,0.2
+040_Text,on,True,2,yellow,Continuous,0.2
+041 Titles,on,True,4,cyan,Continuous,0.4
+042 Table,on,True,7,white,Continuous,0.05
+043 Image,on,True,7,white,Continuous,0.05
+044 Notes,on,True,6,magenta,Continuous,0.13
+045 Schedules,on,True,7,white,Continuous,0.2
+046 Legends,on,True,1,red,Continuous,0.13
+047 Area,on,True,2,yellow,Continuous,0.2
+050 Symbols,on,True,6,magenta,Continuous,0.13
+051 North point,on,True,7,white,Continuous,0.2
+052 Marks,on,True,1,red,Continuous,0.13
+052_Marks,on,True,1,red,Continuous,0.13
+053 Cut lines,on,True,7,white,Continuous,0.3
+054 Scale Bars,on,True,7,white,Continuous,0.3
+054_Scale-Bars,on,True,7,white,Continuous,0.3
+055 Key Plan,on,True,8,,Continuous,0.09
+056 Void,on,True,6,magenta,Continuous,0.09
+057 Window Mark,on,True,1,red,Continuous,0.09
+058 Door Mark,on,True,1,red,Continuous,0.2
+060 Hatch,on,True,9,,Continuous,0.09
+065 H-existing,on,True,253,,Continuous,0.09
+066 Solid Hatch,on,True,2,yellow,Continuous,0.2
+067 Demarcation Hatch,on,True,2,yellow,Continuous,0.2
+069 Hidden-Line,on,True,8,,HIDDEN,0.09
+071 Rev-Clouds,on,True,7,white,Continuous,0.2
+072 Rev-Nos,on,True,6,magenta,Continuous,0.09
+082_8 Dim-Cal,on,True,1,red,Continuous,0.13
+090 Xref Clip,on,True,2,yellow,Continuous,0.2
+091 Sec Layer 1,on,True,4,cyan,Continuous,0.2
+092 Sec Layer 2,on,True,3,green,Continuous,0.2
+093 Sec Layer 3,on,True,1,red,Continuous,0.2
+094 Ele Layer 1,on,True,3,green,Continuous,0.2
+095 Ele Layer 2,on,True,2,yellow,Continuous,0.2
+096 Ele Layer 3,on,True,1,red,Continuous,0.2
+124 Filling,on,True,7,white,Continuous,0.2
+125 Slopes,on,True,5,blue,Continuous,0.13
+126 Retaining wall,on,True,8,,Continuous,0.13
+127 Trench,on,True,6,magenta,HIDDEN,0.2
+141 Tunels,on,True,3,green,Continuous,0.2
+144 Cross Passages,on,True,2,yellow,Continuous,0.2
+145 Emergency Passages,on,True,2,yellow,Continuous,0.2
+146 Shafts,on,True,2,yellow,Continuous,0.2
+162 Retaining Wall,on,True,4,cyan,Continuous,0.2
+168 Retaining Foundation,on,True,4,cyan,Continuous,0.2
+192 Waterproofing,on,True,7,white,HIDDEN,0.2
+193 Insulation,on,True,1,red,Continuous,0.2
+194 Back Fill,on,True,5,blue,Continuous,0.2
+195 Formwork,on,True,1,red,Continuous,0.2
+197 Reinforcement,on,True,2,yellow,Continuous,0.2
+198 Mesh,on,True,1,red,Continuous,0.2
+211 Nonbearing Wall,on,True,3,green,Continuous,0.25
+212 Arch Fea,on,True,2,yellow,Continuous,0.15
+214 Curtain Wall,on,True,6,magenta,Continuous,0.13
+215 Parapet Wall,on,True,1,red,Continuous,0.09
+216 Cladding Wall,on,True,1,red,Continuous,0.2
+220 Wall Partition,on,True,7,white,Continuous,0.2
+221 Wall Conc,on,True,3,green,Continuous,0.35
+223 Wall Brick,on,True,2,yellow,Continuous,0.25
+224 Wall Ytong,on,True,7,white,Continuous,0.25
+225 Wall Cubicle,on,True,1,red,Continuous,0.13
+226 Wall existing,on,True,150,,HIDDEN,0.09
+227 Wall Glass,on,True,4,cyan,Continuous,0.13
+228 Wall Dry,on,True,6,magenta,Continuous,0.13
+229 Wall Feature,on,True,5,blue,Continuous,0.25
+230 Floors,on,True,4,cyan,Continuous,0.5
+231 Floor Above,on,True,8,,HIDDEN,0.2
+234 Composite floors,on,True,6,magenta,Continuous,0.2
+237 Balconies,on,True,6,magenta,Continuous,0.25
+240 Stair_Ramp,on,True,1,red,Continuous,0.13
+246 Ladder,on,True,1,red,Continuous,0.09
+271 Flat roof,on,True,1,red,Continuous,0.2
+272 Pitch Roof,on,True,6,magenta,Continuous,0.13
+276 Arch roof,on,True,5,blue,Continuous,0.2
+277 canopy,on,True,1,red,Continuous,0.13
+280 Structure,on,True,4,cyan,Continuous,0.35
+281 Column,on,True,4,cyan,Continuous,0.35
+292 Steelworks,on,True,2,yellow,Continuous,0.25
+293 Plywood,on,True,7,white,Continuous,0.2
+294 Connection Detail,on,True,1,red,Continuous,0.15
+295 Fixing Detail,on,True,6,magenta,Continuous,0.09
+296 Joint Detail,on,True,1,red,Continuous,0.13
+297 Bearings,on,True,1,red,Continuous,0.13
+298 Tempered Glass,on,True,1,red,Continuous,0.15
+299 Louvres,on,True,8,,Continuous,0.15
+311 Openings,on,True,8,,DASHED,0.09
+312 Shutter,on,True,1,red,HIDDENX2,0.13
+313 Openings fill,on,True,8,,Continuous,0.09
+314 Window,on,True,1,red,Continuous,0.13
+315 Door,on,True,1,red,Continuous,0.13
+316 Shop Front,on,True,6,magenta,HIDDEN2,0.09
+317 High Window,on,True,1,red,HIDDEN2,0.13
+318 Louvre,on,True,6,magenta,Continuous,0.13
+319 Glass Door,on,True,1,red,Continuous,0.13
+320 Access Door,on,True,1,red,HIDDEN,0.09
+321 Window Sill,on,True,9,,Continuous,0.09
+322 Handle,on,True,1,red,Continuous,0.2
+331 Suspended Floors,on,True,2,yellow,Continuous,0.15
+332 Floors Bed,on,True,3,green,Continuous,0.15
+333 Plinths,on,True,9,,Continuous,0.09
+334 Guide rails,on,True,7,white,Continuous,0.15
+335 Floors opening,on,True,1,red,Continuous,0.15
+337 Duct_Void,on,True,6,magenta,Continuous,0.09
+341 Balustrades,on,True,6,magenta,Continuous,0.13
+342 Handrail,on,True,1,red,Continuous,0.2
+350 Ceiling,on,True,8,,Continuous,0.09
+352 Louvred Ceiling,on,True,8,,Continuous,0.15
+354 Plaster Ceiling,on,True,1,red,Continuous,0.15
+374 Sky Light,on,True,1,red,Continuous,0.2
+375 Door trap,on,True,1,red,Continuous,0.15
+376 Roof parapets,on,True,7,white,Continuous,0.15
+378 Walkways,on,True,1,red,Continuous,0.15
+411 Ext_Fin,on,True,6,magenta,Continuous,0.25
+412 Paint and Decoration,on,True,5,blue,Continuous,0.15
+413 Rendering,on,True,5,blue,Continuous,0.15
+417 Ext_Clad,on,True,8,,Continuous,0.09
+418 Ext_Tiles,on,True,1,red,Continuous,0.2
+421 Int_Fin,on,True,5,blue,Continuous,0.13
+422 Int Paint,on,True,5,blue,Continuous,0.15
+423 Int Plaster,on,True,1,red,Continuous,0.15
+426 Int_Glass,on,True,4,cyan,Continuous,0.13
+427 Int_Clad,on,True,9,,Continuous,0.09
+428 Int_Tiles,on,True,6,magenta,Continuous,0.13
+429 Skirting,on,True,1,red,Continuous,0.13
+430 FL_Fin,on,True,8,,Continuous,0.13
+433 Non slip,on,True,1,red,Continuous,0.15
+434 Screeding,on,True,1,red,Continuous,0.15
+436 FL_Tiles,on,True,9,,Continuous,0.13
+437 FL_Carpet,on,True,9,,Continuous,0.13
+446 Stair Nosing,on,True,8,,Continuous,0.15
+447 Nosing strip,on,True,8,,Continuous,0.15
+510 Water Supply,on,True,8,,HIDDEN,0.09
+515 Service Channel,on,True,8,,HIDDEN2,0.05
+516 Floor Drain,on,True,8,,HIDDEN2,0.05
+517 FG Water Tank,on,True,1,red,Continuous,0.15
+570 Air Cont,on,True,9,,Continuous,0.2
+576 Mech Vent Ser,on,True,1,red,Continuous,0.15
+577 Units Vent,on,True,1,red,Continuous,0.15
+581 Fire Hydrant,on,True,1,red,Continuous,0.13
+582 FS Equip,on,True,1,red,Continuous,0.13
+583 FS Shutter,on,True,1,red,HIDDENX2,0.13
+584 Sprinkler,on,True,1,red,Continuous,0.13
+587 Smoke Ext Sys,on,True,1,red,Continuous,0.15
+610 Electrical,on,True,8,,HIDDEN,0.09
+661 Lifts,on,True,2,yellow,Continuous,0.2
+664 Escalatrs,on,True,6,magenta,Continuous,0.13
+664_Escalatrs,on,True,6,magenta,Continuous,0.13
+724 Furnitures,on,True,8,,Continuous,0.2
+725 Counter,on,True,8,,Continuous,0.25
+740 Sanitary,on,True,1,red,Continuous,0.2
+745 Counter Top,on,True,2,yellow,Continuous,0.25
+770 Special Activity,on,True,5,blue,Continuous,0.15
+811 Highways CL,on,True,2,yellow,CENTER,0.5
+813 Carriageway Edges,on,True,1,red,Continuous,0.13
+816 Footpaths,on,True,6,magenta,Continuous,0.25
+817 Cycle-Tracks,on,True,6,magenta,Continuous,0.13
+818 Paved Area,on,True,9,,Continuous,0.09
+819 Carpark,on,True,1,red,Continuous,0.13
+820 Street Furn,on,True,6,magenta,Continuous,0.09
+841 Railways CL,on,True,3,green,CENTER,0.25
+843 Trackwork,on,True,7,white,Continuous,0.35
+914 Boundary,on,True,4,cyan,DASHDOTX2,0.7
+916 Hoardings,on,True,5,blue,DASHED,0.09
+980 Landscaping,on,True,8,,Continuous,0.09
+983 Water Features,on,True,9,,Continuous,0.25
+08310,on,True,83,,Continuous,0.13
+AGC 08200,on,True,41,,Continuous,0.13
+AGC 08204,on,True,71,,Continuous,0.13
+AGC 08210,on,True,51,,Continuous,0.13
+AGC 08214,on,True,131,,Continuous,0.13
+AGC 08215,on,True,241,,Continuous,0.13
+AGC 08216,on,True,216,,Continuous,0.13
+AGC 08224,on,True,131,,Continuous,0.13
+AGC 08225,on,True,241,,Continuous,0.13
+AGC 08226,on,True,216,,Continuous,0.13
+AGC 08240,on,True,30,,Continuous,0.13
+AGC 08244,on,True,90,,Continuous,0.13
+AGC 08245,on,True,81,,Continuous,0.13
+AGC 08246,on,True,181,,Continuous,0.13
+AGC 08250,on,True,30,,Continuous,0.13
+AGC 08254,on,True,90,,Continuous,0.13
+AGC 08255,on,True,81,,Continuous,0.13
+AGC 08256,on,True,181,,Continuous,0.13
+AGC 08290,on,True,51,,Continuous,0.13
+AGC 08294,on,True,90,,Continuous,0.13
+AGC 08320 CFA,on,True,6,magenta,Continuous,0.13
+C-4Hrs Block Wall,on,True,30,,Continuous,
+C-Amended Annotation,on,True,242,,Continuous,
+C-Brick,on,True,20,,Continuous,
+C-Concrete (Plain & Reinforced),on,True,118,,Continuous,
+C-Disabled Toilet & Ramp & Lift,on,True,93,,Continuous,
+C-Floor,on,True,61,,Continuous,
+C-FService,on,True,10,,Continuous,
+C-Glass,on,True,131,,Continuous,
+C-Lightweight Partition - Plasterboard,on,True,31,,Continuous,
+C-Metal Work,on,True,253,,Continuous,
+C-Mosaic or other non-absorbent F T,on,True,221,,Continuous,
+C-Old Approved Layout,on,True,160,,HIDDEN2,
+C-Plaster or Cement Rendering,on,True,53,,Continuous,
+C-Sanitary Fittings,on,True,50,,Continuous,
+C-Solid Concrete Block,on,True,141,,Continuous,
+C-Steel,on,True,201,,Continuous,
+C-Wood,on,True,45,,Continuous,
+C30 F_B Lift Lobby,on,True,30,,Continuous,
+C31 Cinema Lobby,on,True,31,,Continuous,
+C32 Supermarket,on,True,32,,Continuous,
+C41 Hotel Corridor,on,True,41,,Continuous,
+C51 Food_Beverages,on,True,51,,Continuous,
+C71 Circulation,on,True,71,,Continuous,
+C77 Shopping Mall Lift Lobby,on,True,77,,Continuous,
+C107 Landscape,on,True,107,,Continuous,
+C121 Shop Area,on,True,121,,Continuous,
+C141 Office Area,on,True,141,,Continuous,
+C144 Toilet Area,on,True,144,,Continuous,
+C173 Office Lift Lobby,on,True,173,,Continuous,
+C189 Hotel Multi Function Area,on,True,189,,Continuous,
+C202 Hotel Lift Lobby and BOH,on,True,202,,Continuous,
+C244 Projection Room,on,True,244,,Continuous,
+C248 Cinema Area,on,True,248,,Continuous,
+C251 E_M and Common Area,on,True,251,,Continuous,
+C252 Road,on,True,252,,Continuous,
+C253 Car Park Area,on,True,253,,Continuous,
+C254 Void,on,True,254,,Continuous,
+Defpoints,on,False,7,white,Continuous,
