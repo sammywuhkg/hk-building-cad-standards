@@ -2,7 +2,7 @@
 
 **公開分享，歡迎使用。Welcome to use.**
 
-![Hong Kong Building Regulations Calculator — Updated 2027](cover.png)
+![Hong Kong Building Regulations Calculator — Updated 2027](Cover.PNG)
 
 ## Calculator 計算器
 Hong Kong Building Regulations Calculator — GFA Check • GFA Diagram • Car Parking • Sanitary Fitments • Means of Escape • Restaurant Licensing • Lighting & Ventilation • UFA/UFS • EVA Façade • Saleable Area 實用面積 • Fire Compartment • Hand Sketch → DXF • Q&A + Reference
